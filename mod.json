@@ -1,0 +1,9 @@
+{
+    "geode": "5.11.2",
+    "gd": { "win": "2.2081", "mac": "2.2081", "android": "2.2081", "ios": "2.2081" },
+    "id": "finx.plus-shelf",
+    "name": "Plus Shelf",
+    "version": "v1.0.0",
+    "developer": "FinX",
+    "description": "Space bar confirms the high object warning, plus a 10-level shelf in the pause menu."
+}
